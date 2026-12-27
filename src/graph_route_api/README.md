@@ -135,6 +135,10 @@ A API utiliza o algoritmo de Dijkstra para encontrar o menor caminho entre dois 
 
 Esse algoritmo é ideal para problemas em que todos os pesos das arestas são não negativos.
 
+## Uso de IA generativa
+
+A inteligência artificial generativa auxiliou no desenvolvimento deste projeto, contribuindo na correção de erros, na definição e implementação das funcionalidades e na elaboração e execução de testes.
+
 ## Autor
 
 Desenvolvido por Thiago.
